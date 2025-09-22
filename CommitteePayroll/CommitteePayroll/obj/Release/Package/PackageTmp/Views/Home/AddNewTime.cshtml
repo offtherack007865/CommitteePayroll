@@ -1,0 +1,156 @@
+﻿@using CommitteePayroll.Logic
+@using CommitteePayroll.Models
+@model CommitteePayrollVM
+
+
+
+<head>
+    <style>
+        .flex-container {
+            display: flex;
+        }
+
+            .flex-container > div {
+                margin: 10px;
+            }
+    </style>
+</head>
+
+
+
+@if (TempData["Time"] != null)
+{
+    <script type="text/javascript">
+        alert("Added Provider Time");
+    </script>
+}
+<h3> Add Provider Times</h3>
+<h4>Fill Out All Fields</h4>
+
+
+
+
+<div class="container">
+    <div class="flex-container">
+
+        <div>
+
+
+
+
+            @using (Html.BeginForm("AddNewTime", "Home", FormMethod.Post))
+            {
+                <div>
+                    Provider Name:  @Html.DropDownListFor(m => m.providers, new SelectList(Model.providers.Select(x => new { Value = x.ProviderName, Text = x.ProviderName }), "Value", "Text"),
+"Choose Provider", new { @class = "form-control", @id = "Name" })<br />
+                    Committee Name: @Html.DropDownListFor(m => m.committees, new SelectList(Model.committees.Select(x => new { Value = x.Name, Text = x.Name }), "Value", "Text"),
+"Choose Committee", new { @class = "form-control", @id = "Name" }) <br />
+                    Status(M = Member, C = Chair): @Html.DropDownListFor(m => m.timeEntry.Status, new SelectList(Enum.GetValues(typeof(stat))))<br />
+                    Provider/Employee(P = Partner, E = Employee): @Html.DropDownListFor(m => m.timeEntry.provider_Employee, new SelectList(Enum.GetValues(typeof(pe))))<br />
+                    Time In: @Html.TextBoxFor(model => model.timeEntry.TimeIn) <p style="color:red">(Please Add as 7:00:00 AM or 7:00:00 PM)</p><br />
+                    Time Out: @Html.TextBoxFor(model => model.timeEntry.TimeOut)<p style="color:red">(Please Add as 7:00:00 AM or 7:00:00 PM)</p><br />
+                    Date: @Html.TextBoxFor(model => model.timeEntry.DateAdded, new { @type = "date", @Value = DateTime.Now, style = "width:150px" })<br />
+                    Additional Time in Hours:  @Html.TextBoxFor(model => model.timeEntry.AdditionPay)<br />
+                    Type Of Additional Pay: @Html.DropDownListFor(m => m.timeEntry.TypeOfPay, new SelectList(Enum.GetValues(typeof(type)))) (Select Na if not needed)<br />
+
+
+                </div>
+                <br />
+                <button>
+                    <input type="Submit" class="btn btn-default text-dark" value="Add Time" />
+                </button>
+            }
+
+
+        </div>
+
+        <div>
+
+        </div>
+
+        <div>
+
+            @using (Html.BeginForm("TimeInput", "Home", FormMethod.Post))
+            {
+                <div>
+                    Back To Input Screen
+
+                </div>
+                <button>
+                    <input type="Submit" class="btn btn-default text-dark" value="Back" />
+                </button>
+
+            }
+        </div>
+
+
+
+
+    </div>
+</div>
+
+@if (Model.timeEntries.Count() > 0)
+{
+
+    <div style="text-align:center;">
+        <h3>Current Quarter Entries</h3>
+    </div>
+    <font size ="+2"><p style="color:red">If you are going to make updates to a entry, please reselect the committee from the drop down list even if it is correct. </p></font>
+    <br />
+
+
+    <table class="table table-bordered table-responsive table-hover" style="border: 1px solid white; width: 100%;">
+        <tr>
+            <th>Id</th>
+            <th>Provider</th>
+            <th>Committee</th>
+            <th>Status    </th>
+            <th>Partner/Employee</th>
+            <th>SMG_HR_ID</th>
+            <th>Time In</th>
+            <th>Time Out</th>
+            <th>Total Time In Minutes</th>
+            <th>Additional Pay</th>
+            <th>Type Of Additional Pay</th>
+            <th>Date of Meeting</th>
+            <th>Quarter</th>
+            <th></th>
+        </tr>
+
+
+        @foreach (var d in Model.timeEntries)
+        {
+            using (Html.BeginForm("AddNewTime", "Home", FormMethod.Post))
+            {
+                <tr>
+                    <td>@Html.TextBox("Id", d.Id.ToString(), new { style = "width:40px",@readonly = true })</td>
+                    <td>
+                        @Html.TextBox("Provider", d.Provider, new { style = "width:150px", @readonly = true })
+                    </td>
+                    <td>
+                        @Html.DropDownListFor(m => m.committees, new SelectList(Model.committees.Select(x => new { Value = x.Name, Text = x.Name }), "Value", "Text"),
+                        d.Committee, new { style = "width:120px" })
+                </td>
+                    <td>Current:@d.Status <br/> @Html.DropDownList("Status", new SelectList(Enum.GetValues(typeof(stat))), d.Status)</td>
+                <td>Current:@d.provider_Employee <br /> @Html.DropDownList("pe", new SelectList(Enum.GetValues(typeof(pe))), new { style = "width:50px", })</td>
+                <td>@Html.TextBox("SMG_HR_ID", d.SMG_HR_ID, new { style = "width:90px", @readonly = true })</td>
+                <td>@Html.TextBox("TimeIn", d.TimeIn, new { style = "width:70px", @Value = d.TimeIn })</td>
+                <td>@Html.TextBox("TimeOut", d.TimeOut, new { style = "width:70px", @Value = d.TimeOut })</td>
+                <td>@Html.TextBox("TotalTime", d.TotalTime, new { style = "width:50px", @readonly = true })</td>
+                <td>@Html.TextBox("AdditionalPay", d.AdditionPay, new { style = "width:40px", })</td>
+                <td>@Html.DropDownList("TypeOfPay", new SelectList(Enum.GetValues(typeof(type))), d.TypeOfPay)</td>
+                <td>@Html.TextBox("DateAdded", d.DateAdded.ToString(), new { style = "width:90px", @readonly = true })</td>
+                <td>@Html.TextBox("Quarter", d.Quarter, new { style = "width:70px", @readonly = true })</td>
+                <td>
+                    <button>
+                        <input type="Submit" class="btn btn-default text-dark" value="Update" />
+                    </button>
+                </td>
+            </tr>
+        }
+    }
+    </table>
+
+
+
+}

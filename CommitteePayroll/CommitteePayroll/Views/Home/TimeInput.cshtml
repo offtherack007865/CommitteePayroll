@@ -1,0 +1,129 @@
+﻿@using CommitteePayroll.Logic
+@using CommitteePayroll.Models
+@model CommitteePayrollVM
+
+<head>
+    <style>
+        .flex-container {
+            display: flex;
+        }
+
+            .flex-container > div {
+                margin: 10px;
+            }
+
+    </style>
+</head>
+
+<main>
+    <section class="row" aria-labelledby="aspnetTitle">
+        <h2>Form Tnput Input Time</h2>
+
+    </section>
+
+    <div class="container">
+        <div class="flex-container">
+
+
+            <div>
+                <h3>Step 2A: Add New Committees</h3> <br />
+                <div>
+                    <h4>Current Committees</h4>
+                    @Html.DropDownListFor(m => m.committees, new SelectList(Model.committees.Select(x => new { Value = x.Name, Text = x.Name }), "Value", "Text"),
+                         "Current Committees", new { @class = "form-control", @id = "Name", @readonly = true })
+                </div>
+                <br />
+
+                <p style="color: red">
+                    Note: Only Press this if you are needing to add a non-existent committee.
+                </p>
+
+                @using (Html.BeginForm("AddNewCommittee", "Home", FormMethod.Post))
+                {
+                    <button>
+                        <input type="Submit" class="btn btn-default text-dark" value="Add Committee" />
+                    </button>
+                }
+            </div>
+
+
+
+            <div>
+                <h3>Step 2B: Add New Providers</h3> <br />
+                <div>
+                    <h4>Current Providers</h4>
+                    @Html.DropDownListFor(m => m.providers, new SelectList(Model.providers.Select(x => new { Value = x.ProviderName, Text = x.ProviderName }), "Value", "Text"),
+                         "Current Providers", new { @class = "form-control", @id = "Name", @readonly = true })
+                </div>
+                <br />
+
+                <p style="color: red">
+                    Note: Ths is for adding any new providers, not adding new time to providers.
+                </p>
+
+                @using (Html.BeginForm("AddNewProvider", "Home", FormMethod.Post))
+                {
+                    <button>
+                        <input type="Submit" class="btn btn-default text-dark" value="Add Provider" />
+                    </button>
+                }
+            </div>
+
+            <div>
+                <h3>Step 2C: Add Time For Providers</h3> <br />
+
+                <br />
+
+                <p style="color: red">
+                    Note: Ths is for adding time for each provider.
+                </p>
+
+                @using (Html.BeginForm("AddNewTime", "Home", FormMethod.Post))
+                {
+                    <button>
+                        <input type="Submit" class="btn btn-default text-dark" value="Add Time" />
+                    </button>
+                }
+            </div>
+
+            <div>
+                <h3>Step 2D: Proofing Query Print</h3> <br />
+
+                <br />
+
+                
+
+                @using (Html.BeginForm("ProofingQuery", "Home", FormMethod.Post))
+                {
+                    <button>
+                        <input type="Submit" class="btn btn-default text-dark" value="Load Print" />
+                    </button>
+                }
+            </div>
+
+
+        </div>
+
+        <br/>
+
+        <div class="text-center">
+            @using (Html.BeginForm("Index", "Home", FormMethod.Post))
+            {
+                <button>
+                    <input type="Submit" class="btn btn-default text-dark" value="Back" />
+                </button>
+            }
+        </div>
+    </div>
+
+   
+
+</main>
+
+
+
+
+
+
+
+

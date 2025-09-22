@@ -1,0 +1,458 @@
+IF EXISTS (SELECT * FROM sys.objects WHERE type = 'P' AND OBJECT_ID = OBJECT_ID('dbo.spQuarterlyTotalsReport'))
+   drop proc [dbo].[spQuarterlyTotalsReport]
+GO
+CREATE PROCEDURE [dbo].[spQuarterlyTotalsReport] 
+(
+	@inputQuarter [nvarchar] (20)
+	,@inputChairmanPayRate [decimal] (10, 2)
+	,@inputMemberPayRate [decimal] (10, 2)
+)
+AS
+BEGIN
+
+-- Get individual entries for members first.
+declare @memberEntryTable Table
+(
+ [ProviderName] [nvarchar] (300) NOT NULL
+ ,[Committee] [nvarchar] (300) NOT NULL
+ ,[TotalHours] [decimal] (10, 2) NOT NULL
+ ,[Reimbursement] [decimal] (10, 2) NOT NULL
+ ,[TotalChairmanHours] [decimal] (10, 2) NOT NULL
+ ,[TotalMemberHours] [decimal] (10, 2) NOT NULL
+)
+
+
+insert into @memberEntryTable 
+(
+ [ProviderName]
+ ,[Committee]
+ ,[TotalHours]
+ ,[Reimbursement]
+ ,[TotalChairmanHours]
+ ,[TotalMemberHours]
+)
+SELECT [Provider]
+      ,[Committee]
+	  ,case when [Status] = 'C' then 0
+	        else 
+		          round((datediff(MINUTE, [TimeIn], [TimeOut]) + (convert([decimal] (10, 2), [AdditionalPay]) * 60))/60, 2)
+	    end 
+	  + case when [Status] = 'C' then 
+	             round((datediff(MINUTE, [TimeIn], [TimeOut]) + (convert([decimal] (10, 2), [AdditionalPay]) * 60))/60, 2)
+	         else 0
+	    end  as [CalculatedTotalTimeInHours] 
+       ,(175 * case when [Status] = 'C' then 0
+	               else 
+		                round((datediff(MINUTE, [TimeIn], [TimeOut]) + (convert([decimal] (10, 2), [AdditionalPay]) * 60))/60, 2)
+	          end)
+        + (200 * case when [Status] = 'C' then 
+	             round((datediff(MINUTE, [TimeIn], [TimeOut]) + (convert([decimal] (10, 2), [AdditionalPay]) * 60))/60, 2)
+	          else 0
+              end) as [Reimbursement] 
+       ,case when [Status] = 'C' then 
+	             round((datediff(MINUTE, [TimeIn], [TimeOut]) + (convert([decimal] (10, 2), [AdditionalPay]) * 60))/60, 2)
+	     else 0
+         end  as [CalculatedChairmanTotalTimeInHours] 
+	  ,case when [Status] = 'C' then 0
+	        else 
+		          round((datediff(MINUTE, [TimeIn], [TimeOut]) + (convert([decimal] (10, 2), [AdditionalPay]) * 60))/60, 2)
+	    end  as [CalculatedMemberTotalTimeInHours] 
+  FROM [CommitteePayroll].[dbo].[TimeInputs]
+  where [Quarter] = @inputQuarter
+
+-- Sum hours and reimbursement by provider name and committee
+declare @memberEntriesByCommitteeTable Table
+(
+ [ProviderName] [nvarchar] (300) NOT NULL
+ ,[Committee] [nvarchar] (300) NOT NULL
+ ,[TotalHours] [decimal] (10, 2) NOT NULL
+ ,[Reimbursement] [decimal] (10, 2) NOT NULL
+ ,[TotalChairmanHours] [decimal] (10, 2) NOT NULL
+ ,[TotalMemberHours] [decimal] (10, 2) NOT NULL
+)
+
+
+insert into @memberEntriesByCommitteeTable
+(
+ [ProviderName]
+ ,[Committee]
+ ,[TotalHours]
+ ,[Reimbursement]
+ ,[TotalChairmanHours]
+ ,[TotalMemberHours]
+)
+select [ProviderName]
+       ,[Committee]
+	   ,sum([TotalHours])
+       ,sum([Reimbursement])
+       ,sum([TotalChairmanHours])
+	   ,sum([TotalMemberHours])
+  from @memberEntryTable 
+ group by [ProviderName]
+          ,[Committee]   
+		  
+-- Get the Detailed Committee Member Table
+declare @detailedCommitteeMemberTable Table
+(
+    [ProviderName] [nvarchar] (300)
+	,[Quarter] [nvarchar] (20)
+	,[ComplianceCommitteeTotalHours] [decimal] (10,2)
+    ,[ComplianceCommitteeReimbursement] [decimal] (10,2)
+	,[ComplianceCommitteeTotalChairmanHours] [decimal] (10,2)
+	,[ComplianceCommitteeTotalMemberHours] [decimal] (10,2)
+	   
+    ,[SMGFinanceCommitteeTotalHours] [decimal] (10,2)
+	,[SMGFinanceCommitteeReimbursement] [decimal] (10,2)
+    ,[SMGFinanceCommitteeTotalChairmanHours] [decimal] (10,2)
+	,[SMGFinanceCommitteeTotalMemberHours] [decimal] (10,2)
+       
+	,[SMGQualityCommitteeTotalHours] [decimal] (10,2)
+	,[SMGQualityCommitteeReimbursement] [decimal] (10,2)
+	,[SMGQualityCommitteeTotalChairmanHours] [decimal] (10,2)
+	,[SMGQualityCommitteeTotalMemberHours] [decimal] (10,2)
+	   
+	,[ManagedCareAndContractingCommitteeTotalHours] [decimal] (10,2)
+	,[ManagedCareAndContractingCommitteeReimbursement] [decimal] (10,2)
+	,[ManagedCareAndContractingCommitteeTotalChairmanHours] [decimal] (10,2)
+	,[ManagedCareAndContractingCommitteeTotalMemberHours] [decimal] (10,2)
+	   
+	,[TotalHours] [decimal] (10,2)
+		
+	,[TotalReimbursement] [decimal] (10,2)
+		
+	,[TotalChairmanHours] [decimal] (10,2)
+		
+	,[TotalMemberHours] [decimal] (10,2)
+	
+   ,[GrandTotalHours] [decimal] (10,2) NULL
+   ,[GrandTotalReimbursement] [decimal] (10,2) NULL
+   ,[GrandTotalChairmanHours] [decimal] (10,2) NULL
+   ,[GrandTotalMemberHours] [decimal] (10,2) NULL
+   ,[ChairmanPayRate] [decimal] (10,2) NULL
+   ,[MemberPayRate] [decimal] (10,2) NULL
+   ,[GrandTotalChairmanReimbursement] [decimal] (10,2) NULL
+   ,[GrandTotalMemberReimbursement] [decimal] (10,2) NULL
+   ,[GrandTotalCommitteePayment] [decimal] (10,2) NULL
+)
+
+
+insert into @detailedCommitteeMemberTable
+(
+    [ProviderName]
+	,[Quarter]
+	,[ComplianceCommitteeTotalHours]
+    ,[ComplianceCommitteeReimbursement]
+	,[ComplianceCommitteeTotalChairmanHours]
+	,[ComplianceCommitteeTotalMemberHours]
+	   
+    ,[SMGFinanceCommitteeTotalHours]
+	,[SMGFinanceCommitteeReimbursement]
+    ,[SMGFinanceCommitteeTotalChairmanHours]
+	,[SMGFinanceCommitteeTotalMemberHours]
+       
+	,[SMGQualityCommitteeTotalHours]
+	,[SMGQualityCommitteeReimbursement]
+	,[SMGQualityCommitteeTotalChairmanHours]
+	,[SMGQualityCommitteeTotalMemberHours]
+	   
+	,[ManagedCareAndContractingCommitteeTotalHours]
+	,[ManagedCareAndContractingCommitteeReimbursement]
+	,[ManagedCareAndContractingCommitteeTotalChairmanHours]
+	,[ManagedCareAndContractingCommitteeTotalMemberHours]
+	   
+	,[TotalHours]
+		
+	,[TotalReimbursement]
+		
+	,[TotalChairmanHours]
+		
+	,[TotalMemberHours]
+)
+
+-- TotalHours pivot table is atop the joined tables.
+SELECT totalHoursPivotTable.[ProviderName] 
+       ,@inputQuarter as [Quarter]
+       ,isnull(totalHoursPivotTable.[Compliance Committee],0) as [ComplianceCommitteeTotalHours]
+	   ,joinedRimbursementHoursPivotTable.[ComplianceCommitteeReimbursement]
+	   ,joinedTotalChairmanHoursHoursPivotTable.[ComplianceCommitteeTotalChairmanHours]
+	   ,joinedTotalMemberHoursHoursPivotTable.[ComplianceCommitteeTotalMemberHours]
+	   
+       ,isnull(totalHoursPivotTable.[SMG Finance Committee],0) as [SMGFinanceCommitteeTotalHours]
+	   ,joinedRimbursementHoursPivotTable.[SMGFinanceCommitteeReimbursement]
+       ,joinedTotalChairmanHoursHoursPivotTable.[SMGFinanceCommitteeTotalChairmanHours]
+	   ,joinedTotalMemberHoursHoursPivotTable.[SMGFinanceCommitteeTotalMemberHours]
+       
+       ,isnull(totalHoursPivotTable.[SMG Quality Committee],0) as [SMGQualityCommitteeTotalHours]
+	   ,joinedRimbursementHoursPivotTable.[SMGQualityCommitteeReimbursement]
+	   ,joinedTotalChairmanHoursHoursPivotTable.[SMGQualityCommitteeTotalChairmanHours]
+	   ,joinedTotalMemberHoursHoursPivotTable.[SMGQualityCommitteeTotalMemberHours]
+	   
+	   ,isnull(totalHoursPivotTable.[Managed Care & Contracting Committee],0) as [ManagedCareAndContractingCommitteeTotalHours]
+	   ,joinedRimbursementHoursPivotTable.[ManagedCareAndContractingCommitteeReimbursement]
+	   ,joinedTotalChairmanHoursHoursPivotTable.[ManagedCareAndContractingCommitteeTotalChairmanHours]
+	   ,joinedTotalMemberHoursHoursPivotTable.[ManagedCareAndContractingCommitteeTotalMemberHours]
+	   
+	   ,isnull(totalHoursPivotTable.[Compliance Committee],0) +
+	    isnull(totalHoursPivotTable.[SMG Finance Committee],0) +
+		isnull(totalHoursPivotTable.[SMG Quality Committee],0) +
+		isnull(totalHoursPivotTable.[Managed Care & Contracting Committee],0) as [TotalHours]
+		
+	   ,joinedRimbursementHoursPivotTable.[ComplianceCommitteeReimbursement] +
+	    joinedRimbursementHoursPivotTable.[SMGFinanceCommitteeReimbursement] +
+		joinedRimbursementHoursPivotTable.[SMGQualityCommitteeReimbursement] +
+		joinedRimbursementHoursPivotTable.[ManagedCareAndContractingCommitteeReimbursement] as [TotalReimbursement]
+		
+	   ,joinedTotalChairmanHoursHoursPivotTable.[ComplianceCommitteeTotalChairmanHours] +
+	    joinedTotalChairmanHoursHoursPivotTable.[SMGFinanceCommitteeTotalChairmanHours] +
+        joinedTotalChairmanHoursHoursPivotTable.[SMGQualityCommitteeTotalChairmanHours] +
+		joinedTotalChairmanHoursHoursPivotTable.[ManagedCareAndContractingCommitteeTotalChairmanHours] as [TotalChairmanHours]
+		
+	   ,joinedTotalMemberHoursHoursPivotTable.[ComplianceCommitteeTotalMemberHours] +
+	    joinedTotalMemberHoursHoursPivotTable.[SMGFinanceCommitteeTotalMemberHours] +
+        joinedTotalMemberHoursHoursPivotTable.[SMGQualityCommitteeTotalMemberHours] +
+		joinedTotalMemberHoursHoursPivotTable.[ManagedCareAndContractingCommitteeTotalMemberHours] as [TotalMemberHours]
+FROM 
+(
+  SELECT
+    [ProviderName]
+	,[Committee]
+	,[TotalHours]
+	FROM @memberEntriesByCommitteeTable
+) committeeResults
+PIVOT (
+  SUM([TotalHours])
+  FOR [Committee]
+  IN (
+    [Compliance Committee],
+    [SMG Finance Committee],
+    [SMG Quality Committee],
+	[Managed Care & Contracting Committee]
+  )
+) AS totalHoursPivotTable
+
+-- Reimbursement pivot table
+JOIN
+(
+SELECT reimbursementHoursPivotTable.[ProviderName]
+       ,isnull(reimbursementHoursPivotTable.[Compliance Committee], 0) as [ComplianceCommitteeReimbursement]
+       ,isnull(reimbursementHoursPivotTable.[SMG Finance Committee], 0) as [SMGFinanceCommitteeReimbursement]
+       ,isnull(reimbursementHoursPivotTable.[SMG Quality Committee], 0) as [SMGQualityCommitteeReimbursement]
+	   ,isnull(reimbursementHoursPivotTable.[Managed Care & Contracting Committee], 0) as [ManagedCareAndContractingCommitteeReimbursement]
+
+FROM 
+(
+  SELECT
+    [ProviderName]
+	,[Committee]
+	,[Reimbursement]
+	FROM @memberEntriesByCommitteeTable
+) committeeResults
+PIVOT (
+  SUM([Reimbursement])
+  FOR [Committee]
+  IN (
+    [Compliance Committee],
+    [SMG Finance Committee],
+    [SMG Quality Committee],
+	[Managed Care & Contracting Committee]
+  )
+) AS reimbursementHoursPivotTable
+) AS joinedRimbursementHoursPivotTable
+ON joinedRimbursementHoursPivotTable.[ProviderName] = totalHoursPivotTable.[ProviderName]
+
+-- Total Chairman Hours pivot table
+JOIN
+(
+SELECT totalChairmanHoursHoursPivotTable.[ProviderName]
+       ,isnull(totalChairmanHoursHoursPivotTable.[Compliance Committee],0) as [ComplianceCommitteeTotalChairmanHours]
+       ,isnull(totalChairmanHoursHoursPivotTable.[SMG Finance Committee],0) as [SMGFinanceCommitteeTotalChairmanHours]
+       ,isnull(totalChairmanHoursHoursPivotTable.[SMG Quality Committee],0) as [SMGQualityCommitteeTotalChairmanHours]
+	   ,isnull(totalChairmanHoursHoursPivotTable.[Managed Care & Contracting Committee],0) as [ManagedCareAndContractingCommitteeTotalChairmanHours]
+
+FROM 
+(
+  SELECT
+    [ProviderName]
+	,[Committee]
+	,[TotalChairmanHours]
+	FROM @memberEntriesByCommitteeTable
+) committeeResults
+PIVOT (
+  SUM([TotalChairmanHours])
+  FOR [Committee]
+  IN (
+    [Compliance Committee],
+    [SMG Finance Committee],
+    [SMG Quality Committee],
+	[Managed Care & Contracting Committee]
+  )
+) AS totalChairmanHoursHoursPivotTable
+) AS joinedTotalChairmanHoursHoursPivotTable
+ON joinedTotalChairmanHoursHoursPivotTable.[ProviderName] = totalHoursPivotTable.[ProviderName]
+
+JOIN
+(
+-- Total Member Hours pivot table
+SELECT totalMemberHoursHoursPivotTable.[ProviderName]
+       ,isnull(totalMemberHoursHoursPivotTable.[Compliance Committee],0) as [ComplianceCommitteeTotalMemberHours]
+       ,isnull(totalMemberHoursHoursPivotTable.[SMG Finance Committee],0) as [SMGFinanceCommitteeTotalMemberHours]
+       ,isnull(totalMemberHoursHoursPivotTable.[SMG Quality Committee],0) as [SMGQualityCommitteeTotalMemberHours]
+	   ,isnull(totalMemberHoursHoursPivotTable.[Managed Care & Contracting Committee],0) as [ManagedCareAndContractingCommitteeTotalMemberHours]
+FROM 
+(
+  SELECT
+    [ProviderName]
+	,[Committee]
+	,[TotalMemberHours]
+	FROM @memberEntriesByCommitteeTable
+) committeeResults
+PIVOT (
+  SUM([TotalMemberHours])
+  FOR [Committee]
+  IN (
+    [Compliance Committee],
+    [SMG Finance Committee],
+    [SMG Quality Committee],
+	[Managed Care & Contracting Committee]
+  )
+) AS totalMemberHoursHoursPivotTable
+) AS joinedTotalMemberHoursHoursPivotTable
+on joinedTotalMemberHoursHoursPivotTable.[ProviderName] = totalHoursPivotTable.[ProviderName]
+
+	
+-- [GrandTotalHours] [decimal] (10,2) NULL
+-- [GrandTotalReimbursement] [decimal] (10,2) NULL
+-- [GrandTotalChairmanHours] [decimal] (10,2) NULL
+-- [GrandTotalMemberHours] [decimal] (10,2) NULL
+-- [ChairmanPayRate] [decimal] (10,2) NULL
+-- [MemberPayRate] [decimal] (10,2) NULL
+-- [GrandTotalChairmanReimbursement] [decimal] (10,2) NULL
+-- [GrandTotalMemberReimbursement] [decimal] (10,2) NULL
+-- [GrandTotalCommitteePayment] [decimal] (10,2) NULL
+
+-- [TotalHours]
+-- [TotalReimbursement]
+		
+-- [TotalChairmanHours]
+		
+-- [TotalMemberHours]
+
+
+update @detailedCommitteeMemberTable
+   set [ChairmanPayRate] = tot.[ChairmanPayRate]
+       ,[MemberPayRate] = tot.[MemberPayRate]
+       ,[GrandTotalHours] = tot.[GrandTotalHours]
+       ,[GrandTotalReimbursement] = tot.[GrandTotalReimbursement]
+	   ,[GrandTotalChairmanHours] = tot.[GrandTotalChairmanHours]
+	   ,[GrandTotalMemberHours] = tot.[GrandTotalMemberHours]
+	   ,[GrandTotalChairmanReimbursement] = tot.[GrandTotalChairmanReimbursement]
+	   ,[GrandTotalMemberReimbursement] = tot.[GrandTotalMemberReimbursement]
+	   ,[GrandTotalCommitteePayment] =  tot.[GrandTotalCommitteePayment]
+  from
+  (
+    select @inputChairmanPayRate as [ChairmanPayRate]
+           ,@inputMemberPayRate as [MemberPayRate]
+	       ,sum([TotalHours]) as [GrandTotalHours]
+		   ,sum([TotalReimbursement]) as [GrandTotalReimbursement]
+		   ,sum([TotalChairmanHours]) as [GrandTotalChairmanHours]
+		   ,sum([TotalMemberHours]) as [GrandTotalMemberHours]
+		   ,(sum([TotalChairmanHours]) * @inputChairmanPayRate) as [GrandTotalChairmanReimbursement]
+		   ,(sum([TotalMemberHours]) * @inputMemberPayRate) as [GrandTotalMemberReimbursement]
+   		   ,(sum([TotalChairmanHours]) * @inputChairmanPayRate) +
+		    (sum([TotalMemberHours]) * @inputMemberPayRate) as [GrandTotalCommitteePayment]
+	  from @detailedCommitteeMemberTable
+	  
+  ) as tot
+
+declare @detailedCommitteeMemberInExcelTextFormatTable Table
+(
+    [ProviderName] [nvarchar] (300)
+	,[Quarter] [nvarchar] (20)
+	,[ComplianceCommitteeTotalHours] [nvarchar] (20)
+    ,[ComplianceCommitteeReimbursement] [nvarchar] (20)
+	,[ComplianceCommitteeTotalChairmanHours] [nvarchar] (20)
+	,[ComplianceCommitteeTotalMemberHours] [nvarchar] (20)
+	   
+    ,[SMGFinanceCommitteeTotalHours] [nvarchar] (20)
+	,[SMGFinanceCommitteeReimbursement] [nvarchar] (20)
+    ,[SMGFinanceCommitteeTotalChairmanHours] [nvarchar] (20)
+	,[SMGFinanceCommitteeTotalMemberHours] [nvarchar] (20)
+       
+	,[SMGQualityCommitteeTotalHours] [nvarchar] (20)
+	,[SMGQualityCommitteeReimbursement] [nvarchar] (20)
+	,[SMGQualityCommitteeTotalChairmanHours] [nvarchar] (20)
+	,[SMGQualityCommitteeTotalMemberHours] [nvarchar] (20)
+	   
+	,[ManagedCareAndContractingCommitteeTotalHours] [nvarchar] (20)
+	,[ManagedCareAndContractingCommitteeReimbursement] [nvarchar] (20)
+	,[ManagedCareAndContractingCommitteeTotalChairmanHours] [nvarchar] (20)
+	,[ManagedCareAndContractingCommitteeTotalMemberHours] [nvarchar] (20)
+	   
+	,[TotalHours] [nvarchar] (20)
+		
+	,[TotalReimbursement] [nvarchar] (20)
+		
+	,[TotalChairmanHours] [nvarchar] (20)
+		
+	,[TotalMemberHours] [nvarchar] (20)
+	
+   ,[GrandTotalHours] [nvarchar] (20)
+   ,[GrandTotalReimbursement] [nvarchar] (20)
+   ,[GrandTotalChairmanHours] [nvarchar] (20)
+   ,[GrandTotalMemberHours] [nvarchar] (20)
+   ,[ChairmanPayRate] [nvarchar] (20)
+   ,[MemberPayRate] [nvarchar] (20)
+   ,[GrandTotalChairmanReimbursement] [nvarchar] (20)
+   ,[GrandTotalMemberReimbursement] [nvarchar] (20)
+   ,[GrandTotalCommitteePayment] [nvarchar] (20)
+)
+
+
+insert into @detailedCommitteeMemberInExcelTextFormatTable
+select
+     [ProviderName]
+	,[Quarter]
+	,[dbo].[fnConvertHoursDecimalToExcelTextString] ([ComplianceCommitteeTotalHours])
+    ,[dbo].[fnConvertMoneyDecimalToExcelTextString] ([ComplianceCommitteeReimbursement])
+	,[dbo].[fnConvertHoursDecimalToExcelTextString] ([ComplianceCommitteeTotalChairmanHours])
+	,[dbo].[fnConvertHoursDecimalToExcelTextString] ([ComplianceCommitteeTotalMemberHours])
+	   
+    ,[dbo].[fnConvertHoursDecimalToExcelTextString] ([SMGFinanceCommitteeTotalHours])
+	,[dbo].[fnConvertMoneyDecimalToExcelTextString] ([SMGFinanceCommitteeReimbursement])
+    ,[dbo].[fnConvertHoursDecimalToExcelTextString] ([SMGFinanceCommitteeTotalChairmanHours])
+	,[dbo].[fnConvertHoursDecimalToExcelTextString] ([SMGFinanceCommitteeTotalMemberHours])
+       
+	,[dbo].[fnConvertHoursDecimalToExcelTextString] ([SMGQualityCommitteeTotalHours])
+	,[dbo].[fnConvertMoneyDecimalToExcelTextString] ([SMGQualityCommitteeReimbursement])
+	,[dbo].[fnConvertHoursDecimalToExcelTextString] ([SMGQualityCommitteeTotalChairmanHours])
+	,[dbo].[fnConvertHoursDecimalToExcelTextString] ([SMGQualityCommitteeTotalMemberHours])
+	   
+	,[dbo].[fnConvertHoursDecimalToExcelTextString] ([ManagedCareAndContractingCommitteeTotalHours])
+	,[dbo].[fnConvertMoneyDecimalToExcelTextString] ([ManagedCareAndContractingCommitteeReimbursement])
+	,[dbo].[fnConvertHoursDecimalToExcelTextString] ([ManagedCareAndContractingCommitteeTotalChairmanHours])
+	,[dbo].[fnConvertHoursDecimalToExcelTextString] ([ManagedCareAndContractingCommitteeTotalMemberHours])
+	   
+	,[dbo].[fnConvertHoursDecimalToExcelTextString] ([TotalHours])
+		
+	,[dbo].[fnConvertMoneyDecimalToExcelTextString] ([TotalReimbursement])
+		
+	,[dbo].[fnConvertHoursDecimalToExcelTextString] ([TotalChairmanHours])
+		
+	,[dbo].[fnConvertHoursDecimalToExcelTextString] ([TotalMemberHours])
+	
+   ,[dbo].[fnConvertHoursDecimalToExcelTextString] ([GrandTotalHours])
+   ,[dbo].[fnConvertMoneyDecimalToExcelTextString] ([GrandTotalReimbursement])
+   ,[dbo].[fnConvertHoursDecimalToExcelTextString] ([GrandTotalChairmanHours])
+   ,[dbo].[fnConvertHoursDecimalToExcelTextString] ([GrandTotalMemberHours])
+   ,[dbo].[fnConvertMoneyDecimalToExcelTextString] ([ChairmanPayRate])
+   ,[dbo].[fnConvertMoneyDecimalToExcelTextString] ([MemberPayRate])
+   ,[dbo].[fnConvertMoneyDecimalToExcelTextString] ([GrandTotalChairmanReimbursement])
+   ,[dbo].[fnConvertMoneyDecimalToExcelTextString] ([GrandTotalMemberReimbursement])
+   ,[dbo].[fnConvertMoneyDecimalToExcelTextString] ([GrandTotalCommitteePayment])
+  from @detailedCommitteeMemberTable
+
+
+select *
+from @detailedCommitteeMemberInExcelTextFormatTable
+
+END	

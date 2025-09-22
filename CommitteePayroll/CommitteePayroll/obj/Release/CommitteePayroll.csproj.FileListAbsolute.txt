@@ -1,0 +1,742 @@
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.dll.config
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.pdb
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csc.exe
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csc.exe.config
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csc.rsp
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csi.exe
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csi.exe.config
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csi.rsp
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.AppContext.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Console.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.IO.Compression.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Net.Http.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Net.Sockets.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.ValueTuple.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Xml.XPath.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\vbc.exe
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\vbc.exe.config
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\vbc.rsp
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\VBCSCompiler.exe
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Antlr3.Runtime.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\BouncyCastle.Crypto.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Data.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Logic.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Messaging.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Models.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.barcodes.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.bouncy-castle-adapter.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.bouncy-castle-connector.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.commons.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.forms.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.io.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.kernel.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.layout.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.pdfa.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.sign.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.styledxmlparser.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.svg.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Logging.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Options.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Primitives.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Newtonsoft.Json.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Spire.XLS.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Buffers.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Diagnostics.DiagnosticSource.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Memory.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Numerics.Vectors.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.ValueTuple.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Helpers.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Mvc.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Optimization.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Razor.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.Deployment.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.Razor.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\WebGrease.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CallEmailWebApiFromDotNetFramework4.Data.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CallEmailWebApiFromDotNetFramework4.CallFrom4.8.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Spire.Pdf.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.mshtml.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Data.pdb
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Logic.pdb
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Messaging.pdb
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Models.pdb
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\BouncyCastle.Crypto.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.barcodes.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.bouncy-castle-adapter.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.bouncy-castle-connector.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.commons.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.forms.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.io.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.kernel.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.layout.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.pdfa.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.sign.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.styledxmlparser.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.svg.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Logging.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Options.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Primitives.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Newtonsoft.Json.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Spire.XLS.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Buffers.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Diagnostics.DiagnosticSource.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Memory.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Numerics.Vectors.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.ValueTuple.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Helpers.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Mvc.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Optimization.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Razor.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.Deployment.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.Razor.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Antlr3.Runtime.pdb
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CallEmailWebApiFromDotNetFramework4.Data.pdb
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CallEmailWebApiFromDotNetFramework4.CallFrom4.8.pdb
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Spire.Pdf.xml
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.csproj.AssemblyReference.cache
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.csproj.CoreCompileInputs.cache
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.csproj.CopyComplete
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.pdb
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.dll.config
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.pdb
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csc.exe
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csc.exe.config
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csc.rsp
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csi.exe
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csi.exe.config
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csi.rsp
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CSharp.Core.targets
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.Managed.Core.targets
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.VisualBasic.Core.targets
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.Win32.Primitives.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.AppContext.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Collections.Immutable.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Console.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Diagnostics.StackTrace.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Globalization.Calendars.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.IO.Compression.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.IO.Compression.ZipFile.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.IO.FileSystem.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.IO.FileSystem.Primitives.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Net.Http.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Net.Sockets.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Reflection.Metadata.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Security.Cryptography.Encoding.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Security.Cryptography.Primitives.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Text.Encoding.CodePages.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Threading.Tasks.Extensions.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.ValueTuple.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Xml.ReaderWriter.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Xml.XmlDocument.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Xml.XPath.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Xml.XPath.XDocument.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\vbc.exe
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\vbc.exe.config
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\vbc.rsp
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\VBCSCompiler.exe
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\VBCSCompiler.exe.config
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Antlr3.Runtime.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\BouncyCastle.Crypto.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Data.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Logic.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Messaging.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Models.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.barcodes.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.bouncy-castle-adapter.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.bouncy-castle-connector.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.commons.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.forms.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.io.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.kernel.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.layout.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.pdfa.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.sign.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.styledxmlparser.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.svg.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Bcl.AsyncInterfaces.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.DependencyInjection.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Logging.Abstractions.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Logging.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Options.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Primitives.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Web.Infrastructure.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Newtonsoft.Json.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Spire.XLS.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Buffers.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Diagnostics.DiagnosticSource.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Memory.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Numerics.Vectors.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Runtime.CompilerServices.Unsafe.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Threading.Tasks.Extensions.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.ValueTuple.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Helpers.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Mvc.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Optimization.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Razor.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.Deployment.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.Razor.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\WebGrease.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CallEmailWebApiFromDotNetFramework4.Data.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CallEmailWebApiFromDotNetFramework4.CallFrom4.8.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Spire.Pdf.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.mshtml.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Data.pdb
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Logic.pdb
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Messaging.pdb
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Models.pdb
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\BouncyCastle.Crypto.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.barcodes.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.bouncy-castle-adapter.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.bouncy-castle-connector.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.commons.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.forms.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.io.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.kernel.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.layout.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.pdfa.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.sign.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.styledxmlparser.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.svg.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Bcl.AsyncInterfaces.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.DependencyInjection.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Logging.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Logging.Abstractions.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Options.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Primitives.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Newtonsoft.Json.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Spire.XLS.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Buffers.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Diagnostics.DiagnosticSource.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Memory.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Numerics.Vectors.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Runtime.CompilerServices.Unsafe.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Threading.Tasks.Extensions.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.ValueTuple.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Helpers.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Mvc.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Optimization.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Razor.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.Deployment.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.Razor.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Antlr3.Runtime.pdb
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CallEmailWebApiFromDotNetFramework4.Data.pdb
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CallEmailWebApiFromDotNetFramework4.CallFrom4.8.pdb
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Spire.Pdf.xml
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.csproj.AssemblyReference.cache
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.csproj.CoreCompileInputs.cache
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.csproj.CopyComplete
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.pdb
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.dll.config
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.pdb
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csc.exe
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csc.exe.config
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csc.rsp
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csi.exe
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csi.exe.config
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csi.rsp
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CSharp.Core.targets
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.Managed.Core.targets
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.VisualBasic.Core.targets
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.Win32.Primitives.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.AppContext.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Collections.Immutable.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Console.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Diagnostics.StackTrace.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Globalization.Calendars.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.IO.Compression.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.IO.Compression.ZipFile.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.IO.FileSystem.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.IO.FileSystem.Primitives.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Net.Http.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Net.Sockets.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Reflection.Metadata.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Security.Cryptography.Encoding.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Security.Cryptography.Primitives.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Text.Encoding.CodePages.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Threading.Tasks.Extensions.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.ValueTuple.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Xml.ReaderWriter.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Xml.XmlDocument.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Xml.XPath.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Xml.XPath.XDocument.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\vbc.exe
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\vbc.exe.config
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\vbc.rsp
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\VBCSCompiler.exe
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\VBCSCompiler.exe.config
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Antlr3.Runtime.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\BouncyCastle.Crypto.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Data.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Logic.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Messaging.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Models.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.barcodes.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.bouncy-castle-adapter.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.bouncy-castle-connector.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.commons.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.forms.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.io.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.kernel.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.layout.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.pdfa.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.sign.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.styledxmlparser.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.svg.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Bcl.AsyncInterfaces.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.DependencyInjection.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Logging.Abstractions.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Logging.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Options.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Primitives.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Web.Infrastructure.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Newtonsoft.Json.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Spire.XLS.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Buffers.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Diagnostics.DiagnosticSource.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Memory.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Numerics.Vectors.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Runtime.CompilerServices.Unsafe.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Threading.Tasks.Extensions.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.ValueTuple.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Helpers.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Mvc.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Optimization.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Razor.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.Deployment.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.Razor.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\WebGrease.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CallEmailWebApiFromDotNetFramework4.Data.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CallEmailWebApiFromDotNetFramework4.CallFrom4.8.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Spire.Pdf.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.mshtml.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Data.pdb
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Logic.pdb
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Messaging.pdb
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Models.pdb
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\BouncyCastle.Crypto.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.barcodes.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.bouncy-castle-adapter.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.bouncy-castle-connector.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.commons.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.forms.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.io.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.kernel.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.layout.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.pdfa.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.sign.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.styledxmlparser.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.svg.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Bcl.AsyncInterfaces.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.DependencyInjection.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Logging.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Logging.Abstractions.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Options.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Primitives.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Newtonsoft.Json.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Spire.XLS.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Buffers.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Diagnostics.DiagnosticSource.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Memory.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Numerics.Vectors.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Runtime.CompilerServices.Unsafe.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Threading.Tasks.Extensions.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.ValueTuple.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Helpers.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Mvc.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Optimization.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Razor.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.Deployment.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.Razor.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Antlr3.Runtime.pdb
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CallEmailWebApiFromDotNetFramework4.Data.pdb
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CallEmailWebApiFromDotNetFramework4.CallFrom4.8.pdb
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Spire.Pdf.xml
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.csproj.AssemblyReference.cache
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.csproj.CoreCompileInputs.cache
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.csproj.CopyComplete
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.pdb
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.dll.config
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.pdb
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csc.exe.config
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csc.rsp
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csi.exe.config
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csi.rsp
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CSharp.Core.targets
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.Managed.Core.targets
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.VisualBasic.Core.targets
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.Win32.Primitives.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.AppContext.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Collections.Immutable.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Console.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Diagnostics.StackTrace.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Globalization.Calendars.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.IO.Compression.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.IO.Compression.ZipFile.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.IO.FileSystem.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.IO.FileSystem.Primitives.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Net.Http.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Net.Sockets.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Reflection.Metadata.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Security.Cryptography.Encoding.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Security.Cryptography.Primitives.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Text.Encoding.CodePages.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Threading.Tasks.Extensions.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.ValueTuple.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Xml.ReaderWriter.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Xml.XmlDocument.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Xml.XPath.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Xml.XPath.XDocument.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\vbc.exe.config
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\vbc.rsp
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\VBCSCompiler.exe.config
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Antlr3.Runtime.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\BouncyCastle.Crypto.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Data.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Logic.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Messaging.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Models.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.barcodes.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.bouncy-castle-adapter.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.bouncy-castle-connector.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.commons.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.forms.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.io.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.kernel.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.layout.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.pdfa.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.sign.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.styledxmlparser.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.svg.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Bcl.AsyncInterfaces.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.DependencyInjection.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Logging.Abstractions.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Logging.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Options.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Primitives.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Web.Infrastructure.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Newtonsoft.Json.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Spire.XLS.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Buffers.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Diagnostics.DiagnosticSource.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Memory.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Numerics.Vectors.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Runtime.CompilerServices.Unsafe.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Threading.Tasks.Extensions.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.ValueTuple.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Helpers.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Mvc.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Optimization.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Razor.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.Deployment.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.Razor.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\WebGrease.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CallEmailWebApiFromDotNetFramework4.Data.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CallEmailWebApiFromDotNetFramework4.CallFrom4.8.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Spire.Pdf.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.mshtml.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Data.pdb
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Logic.pdb
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Messaging.pdb
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Models.pdb
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\BouncyCastle.Crypto.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.barcodes.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.bouncy-castle-adapter.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.bouncy-castle-connector.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.commons.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.forms.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.io.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.kernel.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.layout.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.pdfa.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.sign.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.styledxmlparser.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.svg.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Bcl.AsyncInterfaces.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.DependencyInjection.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Logging.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Logging.Abstractions.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Options.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Primitives.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Newtonsoft.Json.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Spire.XLS.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Buffers.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Diagnostics.DiagnosticSource.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Memory.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Numerics.Vectors.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Runtime.CompilerServices.Unsafe.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Threading.Tasks.Extensions.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.ValueTuple.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Helpers.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Mvc.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Optimization.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Razor.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.Deployment.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.Razor.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Antlr3.Runtime.pdb
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CallEmailWebApiFromDotNetFramework4.Data.pdb
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CallEmailWebApiFromDotNetFramework4.CallFrom4.8.pdb
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Spire.Pdf.xml
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.csproj.AssemblyReference.cache
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.csproj.CoreCompileInputs.cache
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\Committe.221E34EA.Up2Date
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.pdb
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.dll.config
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.pdb
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csc.exe.config
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csc.rsp
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csi.exe.config
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\csi.rsp
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.Managed.Core.targets
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.AppContext.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Collections.Immutable.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Console.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Globalization.Calendars.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.IO.Compression.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.IO.FileSystem.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Net.Http.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Net.Sockets.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Reflection.Metadata.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.ValueTuple.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Xml.XmlDocument.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Xml.XPath.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\vbc.exe.config
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\vbc.rsp
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\roslyn\VBCSCompiler.exe.config
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Antlr3.Runtime.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\BouncyCastle.Crypto.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Data.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Logic.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Messaging.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Models.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.barcodes.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.bouncy-castle-adapter.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.bouncy-castle-connector.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.commons.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.forms.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.io.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.kernel.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.layout.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.pdfa.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.sign.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.styledxmlparser.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.svg.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Bcl.AsyncInterfaces.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.DependencyInjection.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Logging.Abstractions.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Logging.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Options.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Primitives.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Web.Infrastructure.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Newtonsoft.Json.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Spire.XLS.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Buffers.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Diagnostics.DiagnosticSource.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Memory.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Numerics.Vectors.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Threading.Tasks.Extensions.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.ValueTuple.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Helpers.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Mvc.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Optimization.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Razor.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.Deployment.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.Razor.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\WebGrease.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CallEmailWebApiFromDotNetFramework4.Data.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CallEmailWebApiFromDotNetFramework4.CallFrom4.8.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Spire.Pdf.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.mshtml.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Data.pdb
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Logic.pdb
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Messaging.pdb
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CommitteePayroll.Models.pdb
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\BouncyCastle.Crypto.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.barcodes.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.bouncy-castle-adapter.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.bouncy-castle-connector.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.commons.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.forms.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.io.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.kernel.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.layout.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.pdfa.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.sign.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.styledxmlparser.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\itext.svg.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Bcl.AsyncInterfaces.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.DependencyInjection.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Logging.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Logging.Abstractions.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Options.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.Extensions.Primitives.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Newtonsoft.Json.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Spire.XLS.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Buffers.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Diagnostics.DiagnosticSource.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Memory.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Numerics.Vectors.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Threading.Tasks.Extensions.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.ValueTuple.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Helpers.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Mvc.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Optimization.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.Razor.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.Deployment.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\System.Web.WebPages.Razor.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Antlr3.Runtime.pdb
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CallEmailWebApiFromDotNetFramework4.Data.pdb
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\CallEmailWebApiFromDotNetFramework4.CallFrom4.8.pdb
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\bin\Spire.Pdf.xml
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.csproj.AssemblyReference.cache
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.csproj.CoreCompileInputs.cache
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\Committe.221E34EA.Up2Date
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll\obj\Release\CommitteePayroll.pdb

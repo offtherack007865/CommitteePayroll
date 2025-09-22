@@ -1,0 +1,140 @@
+﻿@{
+    ViewBag.Title = "Home Page";
+}
+
+@using CommitteePayroll.Logic
+@using CommitteePayroll.Models
+@model CommitteePayrollVM
+
+<main>
+    <section class="row" aria-labelledby="aspnetTitle">
+        <h1 id="title">Committee Payroll Program</h1>
+
+    </section>
+
+    @if (TempData["Insert"] != null)
+    {
+        <script type="text/javascript">
+            alert("New Quarter Active");
+        </script>
+    }
+
+    @if (TempData["Already"] != null)
+    {
+        <script type="text/javascript">
+            alert("This Quarter Already Exists");
+        </script>
+    }
+
+    @if (TempData["Closed"] != null)
+    {
+        <script type="text/javascript">
+            alert("Quarter has been closed");
+        </script>
+    }
+
+    @if (TempData["Non-Exist"] != null)
+    {
+        <script type="text/javascript">
+            alert("No Active quarter was found. Please add a new quarter to begin.");
+        </script>
+    }
+
+    @if (TempData["FileCreated"] != null)
+    {
+        <script type="text/javascript">
+            alert("Time Summary File has been created and saved to your desktop.");
+        </script>
+    }
+
+
+    <div>
+        @using (Html.BeginForm("Index", "Home", FormMethod.Post))
+        {
+
+            <p1>
+                <p2 style="font-size:25px;">
+                    Step 1: Enter Quarter (i.e Q1 2023) @Html.TextBoxFor(model => model.Qrt.QRT)
+                    <button>
+                        <input type="Submit" class="btn btn-default text-dark" value="Submit" />
+                    </button>
+                </p2>
+                
+            <p style="color: red">
+                Note: This only needs to be done once. If you try to add a new quarter and get the pop up: This Quarter Already Exists and is open for use. Then you have
+                already added the Quarter and can move to step 2.
+            </p>
+
+            </p1>
+
+        }
+
+    </div>
+
+    <br />
+
+
+    <div>
+        @using (Html.BeginForm("TimeInput", "Home", FormMethod.Post))
+        {
+            <button>
+                <input type="Submit" class="btn btn-default text-dark" value="Step 2: Input Time" />
+            </button>
+        }
+
+    </div>
+
+    <br />
+    <br />
+
+    <div>
+        @using (Html.BeginForm("TimeSummary", "Home", FormMethod.Post))
+        {
+            <button>
+                <input type="Submit" class="btn btn-default text-dark" value="Step 3: Prepare Allocation of Commitee Time Summary" />
+            </button>
+        }
+
+    </div>
+
+    <br />
+    <br />
+
+    <div>
+        @using (Html.BeginForm("QuarterlyPayStubs", "Home", FormMethod.Post))
+        {
+            <button>
+                <input type="Submit" class="btn btn-default text-dark" value="Step 4: Go To Menu to Prepare Quarterly Paystubs" />
+            </button>
+        }
+
+    </div>
+
+    <br />
+    <br />
+
+
+    <div>
+        @using (Html.BeginForm("Finish", "Home", FormMethod.Post))
+        {
+
+            <p1>
+                <p2 style="font-size:25px;">
+                    Step 5: Enter Quarter (i.e Q1 2023) @Html.TextBoxFor(model => model.Qrt.QRT)
+                    <button>
+                        <input type="Submit" class="btn btn-default text-dark" value="Submit" />
+                    </button>
+                </p2>
+               
+            <p style="color: red">
+                Note: Only enter the quarter and press the button when you are completely done entering data for the current quarter
+            </p>
+
+            </p1>
+
+        }
+
+    </div>
+
+
+</main>

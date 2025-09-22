@@ -1,0 +1,79 @@
+﻿@using CommitteePayroll.Logic
+@using CommitteePayroll.Models
+@model Provider
+
+<head>
+    <style>
+        .flex-container {
+            display: flex;
+        }
+
+            .flex-container > div {
+                margin: 10px;
+            }
+    </style>
+</head>
+
+<h3> Add Committee</h3>
+<h4>Fill Out All Fields</h4>
+
+
+
+@if (TempData["Added"] != null)
+{
+    <script type="text/javascript">
+        alert("Added New Provider");
+    </script>
+}
+
+<div class="container">
+    <div class="flex-container">
+
+        <div>
+
+
+
+
+            @using (Html.BeginForm("AddNewProvider", "Home", FormMethod.Post))
+            {
+                <div>
+                    Provider Name: @Html.TextBoxFor(model => model.ProviderName)<br />
+                    SMG HR ID: @Html.TextBoxFor(model => model.SMG_HR_ID)<br />
+                    Position: @Html.DropDownListFor(m => m.Position, new SelectList(Enum.GetValues(typeof(pos))))<br />
+                    Email Address: @Html.TextBoxFor(model => model.EmailAddress)<br />
+
+
+                </div>
+                <br />
+                <button>
+                    <input type="Submit" class="btn btn-default text-dark" value="Add Provider" />
+                </button>
+            }
+
+
+        </div>
+
+        <div>
+
+        </div>
+
+        <div>
+
+            @using (Html.BeginForm("TimeInput", "Home", FormMethod.Post))
+            {
+                <div>
+                    Back To Input Screen
+
+                </div>
+                <button>
+                    <input type="Submit" class="btn btn-default text-dark" value="Back" />
+                </button>
+
+            }
+        </div>
+
+
+
+
+    </div>
+</div>

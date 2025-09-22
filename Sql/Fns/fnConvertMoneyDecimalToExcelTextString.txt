@@ -1,0 +1,22 @@
+IF EXISTS (
+    SELECT * FROM sysobjects WHERE id = object_id(N'fnConvertMoneyDecimalToExcelTextString') 
+    AND xtype IN (N'FN', N'IF', N'TF')
+)
+    DROP FUNCTION [dbo].[fnConvertMoneyDecimalToExcelTextString]
+GO
+Create FUNCTION [dbo].[fnConvertMoneyDecimalToExcelTextString]
+(
+    @inputDecimal [decimal] (10, 2) = null
+)
+RETURNS [nvarchar] (20) AS
+BEGIN
+
+    declare @myHoursDecimalString [nvarchar] (20) = ''
+	select @myHoursDecimalString = [dbo].[fnConvertHoursDecimalToExcelTextString] (@inputDecimal)
+	
+	if (len(@myHoursDecimalString) = 0) begin
+	  return ''
+	end
+	
+    return '$' + @myHoursDecimalString
+END

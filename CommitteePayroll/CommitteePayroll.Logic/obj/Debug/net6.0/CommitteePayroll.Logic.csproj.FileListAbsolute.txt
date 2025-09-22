@@ -1,0 +1,12 @@
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Debug\net6.0\CommitteePayroll.Logic.deps.json
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Debug\net6.0\CommitteePayroll.Logic.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Debug\net6.0\CommitteePayroll.Logic.pdb
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Debug\net6.0\CommitteePayroll.Logic.csproj.AssemblyReference.cache
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Debug\net6.0\CommitteePayroll.Logic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Debug\net6.0\CommitteePayroll.Logic.AssemblyInfoInputs.cache
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Debug\net6.0\CommitteePayroll.Logic.AssemblyInfo.cs
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Debug\net6.0\CommitteePayroll.Logic.csproj.CoreCompileInputs.cache
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Debug\net6.0\CommitteePayroll.Logic.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Debug\net6.0\refint\CommitteePayroll.Logic.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Debug\net6.0\CommitteePayroll.Logic.pdb
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Debug\net6.0\ref\CommitteePayroll.Logic.dll

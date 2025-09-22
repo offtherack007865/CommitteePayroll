@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+	<LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Spire.XLS" Version="13.10.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\callemailwebapifromdotnetframework4\CallEmailWebApiFromDotNetFramework4.CallFrom4.8\CallEmailWebApiFromDotNetFramework4.CallFrom4Dot8.csproj" />
+    <ProjectReference Include="..\..\..\callemailwebapifromdotnetframework4\CallEmailWebApiFromDotNetFramework4.Data\CallEmailWebApiFromDotNetFramework4.Data.csproj" />
+    <ProjectReference Include="..\CommitteePayroll.Logic\CommitteePayroll.Logic.csproj" />
+    <ProjectReference Include="..\CommitteePayroll.Models\CommitteePayroll.Models.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Net" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+
+</Project>

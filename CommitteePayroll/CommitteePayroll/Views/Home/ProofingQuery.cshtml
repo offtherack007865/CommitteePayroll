@@ -1,0 +1,56 @@
+﻿@using CommitteePayroll.Logic
+@using CommitteePayroll.Models
+@model CommitteePayrollVM
+
+
+<script>
+    function CallPrint(strid) {
+        var prtContent = document.getElementById(strid);
+        var WinPrint = window.open('', '', 'letf=100,top=100,width=600,height=600');
+        WinPrint.document.write(prtContent.innerHTML);
+        WinPrint.document.close();
+        WinPrint.focus();
+        WinPrint.print();
+        //WinPrint.close()
+    }
+
+</script>
+
+
+<div id="divPrint">
+    <table class="table table-bordered table-responsive table-hover" style="border: 1px solid white; width: 100%;">
+        <tr>
+            <th>Provider</th>
+            <th>Committee</th>
+            <th>Status    </th>
+            <th>Time In</th>
+            <th>Time Out</th>
+            <th>Total Time In Minutes</th>
+            <th>Additional Pay</th>
+            <th>Type Of Additional Pay</th>
+            <th>Date of Meeting</th>
+        </tr>
+
+
+        @foreach (var d in Model.timeEntries)
+        {
+            
+                <tr>
+                    <td>@d.Provider</td>
+                    <td>@d.Committee</td>
+                    <td>@d.Status</td>
+                    <td>@d.TimeIn</td>
+                    <td>@d.TimeOut</td>
+                    <td>@d.TotalTime</td>
+                    <td>@d.AdditionPay</td>
+                    <td>@d.TypeOfPay</td>
+                    <td>@d.DateAdded.ToShortDateString()</td>
+                </tr>
+            
+        }
+    </table>
+
+
+</div>
+
+<input type="button" onclick="CallPrint('divPrint')" value="Print" />

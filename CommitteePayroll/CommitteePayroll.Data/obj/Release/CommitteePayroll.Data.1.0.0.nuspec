@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>CommitteePayroll.Data</id>
+    <version>1.0.0</version>
+    <authors>CommitteePayroll.Data</authors>
+    <description>Package Description</description>
+    <dependencies>
+      <group targetFramework=".NETFramework4.8">
+        <dependency id="CommitteePayroll.Logic" version="1.0.0" exclude="Build,Analyzers" />
+        <dependency id="CommitteePayroll.Models" version="1.0.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+    <frameworkAssemblies>
+      <frameworkAssembly assemblyName="System.Net" targetFramework=".NETFramework4.8" />
+      <frameworkAssembly assemblyName="System.Net.Http" targetFramework=".NETFramework4.8" />
+    </frameworkAssemblies>
+  </metadata>
+  <files>
+    <file src="C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Data\bin\Release\net48\CommitteePayroll.Data.dll" target="lib\net48\CommitteePayroll.Data.dll" />
+  </files>
+</package>

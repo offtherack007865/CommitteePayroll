@@ -1,0 +1,77 @@
+﻿@using CommitteePayroll.Logic
+@using CommitteePayroll.Models
+@model CommitteePayrollVM
+
+<main>
+
+    @if (TempData["Open"] != null)
+    {
+        <script type="text/javascript">
+            alert("File Opening....");
+        </script>
+    }
+
+    @if (TempData["Indv"] != null)
+    {
+        <script type="text/javascript">
+            alert("Individual Files created and emailing providers");
+        </script>
+    }
+
+
+    <div>
+        @using (Html.BeginForm("AllProviderList", "Home", FormMethod.Post))
+        {
+
+            <p1>
+                Step 4A:Export Summit Wide Copy of Paystubs
+                <button>
+                    <input type="Submit" class="btn btn-default text-dark" value="Run Report" />
+                </button>
+
+            </p1>
+
+        }
+
+    </div>
+
+
+
+    <br />
+    <br />
+
+    <div>
+        @using (Html.BeginForm("IndividualPayStubs", "Home", FormMethod.Post))
+        {
+            <p1>
+                Step 4B: Export and email individual paystubs:(Press Only Once)
+                <button>
+                    <input type="Submit" class="btn btn-default text-dark" value="Run Report" />
+                </button>
+
+            </p1>
+        }
+
+    </div>
+
+    <br />
+    <br />
+
+    <div>
+        @using (Html.BeginForm("EmailReport", "Home", FormMethod.Post))
+        {
+            <p1>
+                Step 4C: View quarterly report header to verify all paystubs have been sent:
+                <button>
+                    <input type="Submit" class="btn btn-default text-dark" value="Run Report" />
+                </button>
+
+            </p1>
+        }
+
+    </div>
+
+
+
+
+</main>

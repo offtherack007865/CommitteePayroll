@@ -1,0 +1,218 @@
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\CommitteePayroll.Logic.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\CommitteePayroll.Logic.pdb
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Spire.Pdf.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Spire.XLS.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\GemBox.Spreadsheet.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.barcodes.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.bouncy-castle-connector.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.forms.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.io.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.kernel.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.layout.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.pdfa.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.sign.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.styledxmlparser.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.svg.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.bouncy-castle-adapter.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.commons.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.Logging.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.Options.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.Primitives.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Newtonsoft.Json.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\BouncyCastle.Crypto.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Buffers.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Diagnostics.DiagnosticSource.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Memory.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Numerics.Vectors.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Threading.Tasks.Extensions.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.ValueTuple.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\CommitteePayroll.Models.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\CommitteePayroll.Models.pdb
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.csproj.AssemblyReference.cache
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.AssemblyInfoInputs.cache
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.AssemblyInfo.cs
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.csproj.CoreCompileInputs.cache
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.csproj.CopyComplete
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.pdb
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\CommitteePayroll.Logic.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\CommitteePayroll.Logic.pdb
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Spire.Pdf.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Spire.XLS.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\GemBox.Spreadsheet.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.barcodes.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.bouncy-castle-connector.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.forms.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.io.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.kernel.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.layout.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.pdfa.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.sign.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.styledxmlparser.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.svg.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.bouncy-castle-adapter.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.commons.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Bcl.AsyncInterfaces.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.DependencyInjection.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.Logging.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.Logging.Abstractions.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.Options.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.Primitives.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Newtonsoft.Json.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\BouncyCastle.Crypto.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Buffers.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Diagnostics.DiagnosticSource.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Memory.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Numerics.Vectors.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Runtime.CompilerServices.Unsafe.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Threading.Tasks.Extensions.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.ValueTuple.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\CommitteePayroll.Models.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\CommitteePayroll.Models.pdb
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.csproj.AssemblyReference.cache
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.GeneratedMSBuildEditorConfig.editorconfig
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.AssemblyInfoInputs.cache
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.AssemblyInfo.cs
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.csproj.CoreCompileInputs.cache
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.csproj.CopyComplete
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.pdb
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\CommitteePayroll.Logic.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\CommitteePayroll.Logic.pdb
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Spire.Pdf.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Spire.XLS.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\GemBox.Spreadsheet.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.barcodes.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.bouncy-castle-connector.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.forms.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.io.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.kernel.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.layout.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.pdfa.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.sign.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.styledxmlparser.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.svg.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.bouncy-castle-adapter.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.commons.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Bcl.AsyncInterfaces.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.DependencyInjection.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.Logging.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.Logging.Abstractions.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.Options.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.Primitives.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Newtonsoft.Json.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\BouncyCastle.Crypto.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Buffers.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Diagnostics.DiagnosticSource.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Memory.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Numerics.Vectors.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Runtime.CompilerServices.Unsafe.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Threading.Tasks.Extensions.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.ValueTuple.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\CommitteePayroll.Models.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\CommitteePayroll.Models.pdb
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.csproj.AssemblyReference.cache
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.GeneratedMSBuildEditorConfig.editorconfig
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.AssemblyInfoInputs.cache
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.AssemblyInfo.cs
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.csproj.CoreCompileInputs.cache
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.sourcelink.json
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.csproj.CopyComplete
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.pdb
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\CommitteePayroll.Logic.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\CommitteePayroll.Logic.pdb
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Spire.Pdf.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Spire.XLS.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\GemBox.Spreadsheet.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.barcodes.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.bouncy-castle-connector.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.forms.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.io.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.kernel.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.layout.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.pdfa.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.sign.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.styledxmlparser.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.svg.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.bouncy-castle-adapter.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.commons.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Bcl.AsyncInterfaces.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.DependencyInjection.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.Logging.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.Logging.Abstractions.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.Options.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.Primitives.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Newtonsoft.Json.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\BouncyCastle.Crypto.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Buffers.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Diagnostics.DiagnosticSource.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Memory.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Numerics.Vectors.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Runtime.CompilerServices.Unsafe.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Threading.Tasks.Extensions.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.ValueTuple.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\CommitteePayroll.Models.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\CommitteePayroll.Models.pdb
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.csproj.AssemblyReference.cache
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.GeneratedMSBuildEditorConfig.editorconfig
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.AssemblyInfoInputs.cache
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.AssemblyInfo.cs
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.csproj.CoreCompileInputs.cache
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.sourcelink.json
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\Committe.A5118287.Up2Date
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.pdb
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\CommitteePayroll.Logic.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\CommitteePayroll.Logic.pdb
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Spire.Pdf.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Spire.XLS.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\GemBox.Spreadsheet.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.barcodes.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.bouncy-castle-connector.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.forms.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.io.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.kernel.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.layout.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.pdfa.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.sign.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.styledxmlparser.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.svg.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.bouncy-castle-adapter.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\itext.commons.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Bcl.AsyncInterfaces.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.DependencyInjection.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.Logging.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.Logging.Abstractions.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.Options.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Microsoft.Extensions.Primitives.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\Newtonsoft.Json.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\BouncyCastle.Crypto.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Buffers.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Diagnostics.DiagnosticSource.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Memory.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Numerics.Vectors.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Runtime.CompilerServices.Unsafe.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.Threading.Tasks.Extensions.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\System.ValueTuple.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\CommitteePayroll.Models.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\bin\Release\net48\CommitteePayroll.Models.pdb
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.csproj.AssemblyReference.cache
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.GeneratedMSBuildEditorConfig.editorconfig
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.AssemblyInfoInputs.cache
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.AssemblyInfo.cs
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.csproj.CoreCompileInputs.cache
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.sourcelink.json
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\Committe.A5118287.Up2Date
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Logic\obj\Release\net48\CommitteePayroll.Logic.pdb

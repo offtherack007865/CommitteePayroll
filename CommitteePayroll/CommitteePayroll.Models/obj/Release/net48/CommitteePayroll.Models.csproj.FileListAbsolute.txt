@@ -1,0 +1,48 @@
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\bin\Release\net48\CommitteePayroll.Models.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\bin\Release\net48\CommitteePayroll.Models.pdb
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.csproj.AssemblyReference.cache
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.AssemblyInfoInputs.cache
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.AssemblyInfo.cs
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.csproj.CoreCompileInputs.cache
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.pdb
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Models\bin\Release\net48\CommitteePayroll.Models.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Models\bin\Release\net48\CommitteePayroll.Models.pdb
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.csproj.AssemblyReference.cache
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.GeneratedMSBuildEditorConfig.editorconfig
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.AssemblyInfoInputs.cache
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.AssemblyInfo.cs
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.csproj.CoreCompileInputs.cache
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.pdb
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Models\bin\Release\net48\CommitteePayroll.Models.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Models\bin\Release\net48\CommitteePayroll.Models.pdb
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.csproj.AssemblyReference.cache
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.GeneratedMSBuildEditorConfig.editorconfig
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.AssemblyInfoInputs.cache
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.AssemblyInfo.cs
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.csproj.CoreCompileInputs.cache
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.sourcelink.json
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.pdb
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\bin\Release\net48\CommitteePayroll.Models.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\bin\Release\net48\CommitteePayroll.Models.pdb
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.csproj.AssemblyReference.cache
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.GeneratedMSBuildEditorConfig.editorconfig
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.AssemblyInfoInputs.cache
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.AssemblyInfo.cs
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.csproj.CoreCompileInputs.cache
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.sourcelink.json
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.pdb
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\bin\Release\net48\CommitteePayroll.Models.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\bin\Release\net48\CommitteePayroll.Models.pdb
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.csproj.AssemblyReference.cache
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.GeneratedMSBuildEditorConfig.editorconfig
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.AssemblyInfoInputs.cache
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.AssemblyInfo.cs
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.csproj.CoreCompileInputs.cache
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.sourcelink.json
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Models\obj\Release\net48\CommitteePayroll.Models.pdb

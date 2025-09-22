@@ -1,0 +1,48 @@
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\bin\Debug\net48\CommitteePayroll.Messaging.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\bin\Debug\net48\CommitteePayroll.Messaging.pdb
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.csproj.AssemblyReference.cache
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.AssemblyInfoInputs.cache
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.AssemblyInfo.cs
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.csproj.CoreCompileInputs.cache
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.dll
+C:\Users\dllee\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.pdb
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.GeneratedMSBuildEditorConfig.editorconfig
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.AssemblyInfoInputs.cache
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.AssemblyInfo.cs
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.csproj.CoreCompileInputs.cache
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\bin\Debug\net48\CommitteePayroll.Messaging.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\bin\Debug\net48\CommitteePayroll.Messaging.pdb
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.csproj.AssemblyReference.cache
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.dll
+T:\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.pdb
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\bin\Debug\net48\CommitteePayroll.Messaging.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\bin\Debug\net48\CommitteePayroll.Messaging.pdb
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.csproj.AssemblyReference.cache
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.GeneratedMSBuildEditorConfig.editorconfig
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.AssemblyInfoInputs.cache
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.AssemblyInfo.cs
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.csproj.CoreCompileInputs.cache
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.sourcelink.json
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.dll
+R:\Development\DUSTIN'S Repository\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.pdb
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\bin\Debug\net48\CommitteePayroll.Messaging.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\bin\Debug\net48\CommitteePayroll.Messaging.pdb
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.csproj.AssemblyReference.cache
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.GeneratedMSBuildEditorConfig.editorconfig
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.AssemblyInfoInputs.cache
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.AssemblyInfo.cs
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.csproj.CoreCompileInputs.cache
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.sourcelink.json
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.dll
+F:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.pdb
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\bin\Debug\net48\CommitteePayroll.Messaging.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\bin\Debug\net48\CommitteePayroll.Messaging.pdb
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.csproj.AssemblyReference.cache
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.GeneratedMSBuildEditorConfig.editorconfig
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.AssemblyInfoInputs.cache
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.AssemblyInfo.cs
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.csproj.CoreCompileInputs.cache
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.sourcelink.json
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.dll
+D:\source\repos\committeepayroll\CommitteePayroll\CommitteePayroll.Messaging\obj\Debug\net48\CommitteePayroll.Messaging.pdb

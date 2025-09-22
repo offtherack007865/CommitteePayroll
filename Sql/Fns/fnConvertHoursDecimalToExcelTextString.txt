@@ -1,0 +1,83 @@
+IF EXISTS (
+    SELECT * FROM sysobjects WHERE id = object_id(N'fnConvertHoursDecimalToExcelTextString') 
+    AND xtype IN (N'FN', N'IF', N'TF')
+)
+    DROP FUNCTION [dbo].[fnConvertHoursDecimalToExcelTextString]
+GO
+Create FUNCTION [dbo].[fnConvertHoursDecimalToExcelTextString]
+(
+    @inputDecimal [decimal] (10, 2) = null
+)
+RETURNS [nvarchar] (20) AS
+BEGIN
+    if (@inputDecimal is NULL) begin
+	  return ''
+	end
+
+    if (@inputDecimal = 0) begin
+	  return ''
+	end
+	
+	declare @myDecimalString [nvarchar] (20) = ''
+	
+	-- Convert input decimal to string.
+	set @myDecimalString = convert([nvarchar] (20), @inputDecimal)
+	
+    -- Case where there's no decimal point in the string 	
+    if (CHARINDEX('.', @myDecimalString) <= 0) begin
+	  return @myDecimalString + '.0'
+	end 
+	
+	-- Case where the decimal point is the last character in the string
+    if (CHARINDEX('.', @myDecimalString) = len(@myDecimalString)) begin
+	  return substring(@myDecimalString, (len(@myDecimalString) - 1), 1) + '.0'
+	end 
+	
+    declare @wholepart [nvarchar] (20) = ''
+	declare @decimalpart [nvarchar] (20) = ''
+    declare @stringTable Table
+    (
+       [id] [int]
+       ,[value] [nvarchar] (20)
+    )
+
+    insert into @stringTable
+    select * from [dbo].[fnSplitString] (@myDecimalString, '.')
+
+    select @wholepart = [value] from @stringTable where [id] = 1;
+    select @decimalpart = [value] from @stringTable where [id] = 2;
+	
+	-- insert commas into wholepart
+	declare @rightMostDigitOfWholePart [nvarchar] (1) = ''
+	declare @digitCtrFromEndOfWholePart [int] = -1
+	declare @lengthOfWholePart [int] = -1
+	
+	declare @wholepartWithCommaSeparators [nvarchar] (20) = ''
+
+	set @lengthOfWholePart = len(@wholepart)
+	if (@lengthOfWholePart >= 4) begin
+	  set @digitCtrFromEndOfWholePart = len(@wholepart)
+	  while (@digitCtrFromEndOfWholePart > 0) begin
+	    if (@digitCtrFromEndOfWholePart >= 4) begin
+  	      set @wholepartWithCommaSeparators = @wholepartWithCommaSeparators + ',' + substring(@wholepart, @digitCtrFromEndOfWholePart - 2, 3)
+	      set @digitCtrFromEndOfWholePart = @digitCtrFromEndOfWholePart - 3
+	    end
+	    else begin
+  		  set @wholepartWithCommaSeparators = substring(@wholepart, 1, @digitCtrFromEndOfWholePart) + @wholepartWithCommaSeparators
+		  set @digitCtrFromEndOfWholePart = -1
+	    end
+	  end
+	end
+    else begin
+	  set @wholepartWithCommaSeparators = @wholepart
+    end 	
+	
+	
+	set @decimalPart =
+	    case when len(@decimalpart) = 0 then '00'
+		     when len(@decimalpart) = 1 then @decimalpart + '0'
+		     when len(@decimalpart) = 2 then @decimalpart
+		end
+
+    return @wholepartWithCommaSeparators + '.' + @decimalPart
+END

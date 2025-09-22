@@ -1,0 +1,30 @@
+﻿@using CommitteePayroll.Logic
+@using CommitteePayroll.Models
+@model CommitteePayrollVM
+
+
+<table class="table table-bordered table-responsive table-hover">
+    <tr>
+        <th>Date Of Meeting</th>
+        <th>Provider</th>
+        <th>SMG_HR_ID</th>
+        <th>Committee</th>
+        <th>Time In</th>
+        <th>Time Out</th>
+        <th>Additional Pay</th>
+        <th>Type Of Additional Pay</th>
+    </tr>
+    @foreach (var d in Model.timeEntries)
+    {
+        <tr>
+            <td>@d.DateAdded</td>
+            <td>@d.Provider</td>
+            <td>@d.SMG_HR_ID</td>
+            <td>@d.Committee</td>
+            <td>@d.TimeIn</td>
+            <td>@d.TimeOut</td>
+            <td>@d.AdditionPay</td>
+            <td>@d.TypeOfPay</td>
+        </tr>
+    }
+</table>

@@ -1,0 +1,52 @@
+﻿@using CommitteePayroll.Logic
+@using CommitteePayroll.Models
+@model CommitteePayrollVM
+
+
+
+<div style="text-align:center;">
+    <h3>Email List For @Model.Qrt.QRT</h3>
+</div>
+<div style="border-style: solid; border-color: Green;">
+
+
+    <table class="table table-bordered table-responsive table-hover" style="border: 1px solid white; width: 100%;">
+        <tr>
+            <th>Provider</th>
+            <th>Committee</th>
+            <th>SMG_HR_ID</th>
+            <th>Quarter</th>
+            <th>Email</th>
+            <th>Email Date</th>
+        </tr>
+
+
+        @foreach (var d in Model.email)
+        {
+            <tr>
+                <td>@d.Provider</td>
+                <td>@d.Committee</td>
+                <td>@d.SMG_HR_ID</td>
+                <td>@d.Quarter</td>
+                <td>@d.Email</td>
+                <td>@d.EmailDate</td>
+            </tr>
+        }
+    </table>
+
+</div>
+
+<div>
+
+    @using (Html.BeginForm("Index", "Home", FormMethod.Post))
+    {
+        <button>
+            <input type="Submit" class="btn btn-default text-dark" value="Home" />
+        </button>
+
+    }
+</div>
+
+
+
+
